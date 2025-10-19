@@ -10,9 +10,11 @@ app.use(express.static(path.join(__dirname, 'public')));
 
 // Route for the homepage
 app.get('/', (req, res) => {
+  res.setHeader('X-Served-By', replicaApp);
   res.sendFile(path.join(__dirname, 'public', 'index.html'));
   console.log(`Request served by ${replicaApp}`);
 });
+
 
 // Start the server
 app.listen(port, () => {

@@ -146,5 +146,5 @@ docker-compose down -v
 ## Author
 
 **Gilbert Mutai**  
-Cloud & DevOps Engineer | Automation Enthusiast  
+DevOps Engineer | Cloud Engineer  
  Passionate about scalable, automated infrastructure and distributed systems.  
